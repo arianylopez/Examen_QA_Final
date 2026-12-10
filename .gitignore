@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+app/*.apk
+allure-results/
+allure-report/
+reports/
+*.log
