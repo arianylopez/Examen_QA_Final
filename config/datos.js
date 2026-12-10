@@ -1,6 +1,6 @@
 require('./env');
 
-// Los Examples de cada feature son la fuente principal de datos.
+// Los valores de cada Scenario son la fuente principal de datos.
 // Estas variables permiten modificar valores desde PowerShell o Jenkins.
 module.exports = {
     appPackage: 'test.tiendaqa.mobile',

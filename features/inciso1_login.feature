@@ -3,11 +3,7 @@
 Feature: Inciso 1 - Acceso a Tienda QA
   Como cliente quiero ingresar con credenciales válidas para acceder al catálogo.
 
-  Scenario Outline: Iniciar sesión con el usuario <usuario>
+  Scenario: Iniciar sesión con el usuario cnueva
     Given que la tienda está en la pantalla de ingreso con datos iniciales
-    When ingreso con el usuario "<usuario>" y la contraseña "<clave>"
+    When ingreso con el usuario "cnueva" y la contraseña "Tienda123!"
     Then debo acceder al catálogo de productos
-
-    Examples:
-      | usuario | clave      |
-      | cnueva  | Tienda123! |
